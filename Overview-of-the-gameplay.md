@@ -1,0 +1,2 @@
+# Description
+The battleship is a guessing game for two players. It plays on the dominant grid, and each player's fleet is marked on it. The position of the team is hidden in the position of other players. Players alternately take turns to "shoot" on other players' ships, and the goal of the game is to destroy the opposing player's fleet.
