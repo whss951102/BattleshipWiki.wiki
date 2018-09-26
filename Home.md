@@ -1,3 +1,5 @@
+![Home page](https://lh3.googleusercontent.com/R1R44l_Kzei0U4OiAJgLyjbnHJzoYZJmuomkYkPzijhkZ-j309GQxb6OWvKFUrcMfOP4)
+
 # Team and Title Details
 Team: 7  
 
