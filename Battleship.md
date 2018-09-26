@@ -44,3 +44,78 @@ The user playing will have an interface presented to them where they are able to
 It shows all the players on the left hand ship and the opponent's attack on the player. The right side of the screen shows the player's attack on the opponent.
 
 ![Game Mode](https://www.google.com/searchq=battleships+Grid&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj5_sSqmdbdAhWHOI8KHUutDasQ_AUICigB&biw=1366&bih=631#imgrc=LsaBDU-UCkXrGM:)
+
+# Gameplay
+### Components
+* 2 game units
+* 10 plastic ships
+* 4 runners of white pegs
+* 2 runners of red pegs
+* Label sheet
+
+Each player's fleet contains 5 different ships:
+* Carrier (5 holes)
+* Battleship (4 holes)
+* Cruiser (3 holes)
+* Submarine (3 holes)
+* Destroyer (2 holes)
+
+### Setup
+You and your opponent sit facing each other and neighter can see the other's ocean grid.
+Place your fleet of 5 ships on the ocean grid.
+
+Rules for placing ships:
+* Place each ship in any horizontal or vertical position but not diagonally.
+* Don't place a ship so that any part of it overlaps letters, numbers, the edge of the grid or another ship.
+* Don't change the position of any ships once the game has begun
+
+### Game Play
+Decide who will start. You and your opponent will alternate turns, calling out one shot per turn to try to hit each other's ships.
+On your turn, pick a target hole and call out its location by letter and number
+When you call a shot, your opponent must tell you whether your shot is a hit or a miss.
+
+  1. It's a hit!
+     If you call out a shot location that is occupied by a ship on your opponent's ocean grid, your shot is a hit!
+     Your opponent tells you which ship you have hit (cruiser, submarine, battleship, etc...).
+     Record your hit by placing a red peg on your target grid. Your opponent places a red peg in the corresponding hole of 
+     the ship on his ocean grid.
+
+  2. It's a miss!
+     If you call out a shot location not occupied by a ship on your opponent's ocean grid, its a miss.
+     Record your miss by placing a white peg in the corresponding target hole on your target grid, so you will remember 
+     this location and won't call this shot again.
+
+### Sinking a Ship
+Once all the holes in any one ship are filled with red pegs, the ship will sink. The owner of that ship must announce which ship was sunk.
+
+### End of the Game
+If you are the first player to sink your opponent's entire fleet of 5 ships, you win the game.
+
+# Assets
+## Pictures and screenshot
+### Main menu
+![Menu](https://ubistatic19-a.akamaihd.net/ubicomstatic/en-US/global/media/Battleship-ubicom-SS-01-main_menu_259507.jpg)
+
+### Ships
+![Ships](http://lecampsurleweb.com/media/zoo/images/battleship-clipart-battleship-game_8da5b6c5fae20df2b1edf9f495e4c4ea.jpg)
+
+### Boards
+![Sketch of Board](http://www.datagenetics.com/blog/december32011/progress.png)
+
+![Multiple player on board](http://img.bhs4.com/95/D/95D550FDD0C1DD4888B206C17857C36C26110B6B_lis.jpg)
+
+### End Screen
+![End screen](https://i1.wp.com/apk4best.com/wp-content/uploads/2018/05/PREVIEW_SCREENSHOT3_493605.png?fit=1280%2C720&ssl=1)
+
+### Sound
+[Background Music](https://www.proudmusiclibrary.com/en/track/they-are-returning)
+
+[Error sound](https://www.soundsnap.com/wrong_item_touch_2_wav)
+
+[Boat sinking sound](https://ship.ambient-mixer.com/bowels-of-a-sinking-ship)
+
+[Bomb drop sound](http://soundbible.com/1582-Bomb-Drop.html)
+
+[Winner sound](http://soundbible.com/1823-Winning-Triumphal-Fanfare.html)
+
+[Loser sound](http://soundbible.com/1830-Sad-Trombone.html)
