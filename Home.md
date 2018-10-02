@@ -123,3 +123,6 @@ If you are the first player to sink your opponent's entire fleet of 5 ships, you
 [Winner sound](http://soundbible.com/1823-Winning-Triumphal-Fanfare.html)
 
 [Loser sound](http://soundbible.com/1830-Sad-Trombone.html)
+
+# Code conversion issues
+All team member was been assign to convert their part of coding within the battleship game. Although the conversion is successful,all the parts of the code compile it as a whole could not functional and would not be able work. 
